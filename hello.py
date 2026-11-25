@@ -1,4 +1,4 @@
-name = input("What is your name? ")
+name = input("Как тебя зовут? ")
 if not name:
-	print("You didn't enter a name.")
-print(f"Hello, {name}!")
+	print("Ты не ввел имя.")
+print(f"Привет, {name}!")
