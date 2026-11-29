@@ -4,3 +4,9 @@ def add(a, b):
 
 def sub(a, b):
 	return a - b
+
+
+def div(a, b):
+	if b == 0:
+		raise ZeroDivisionError("Division by zero.")
+	return a / b
