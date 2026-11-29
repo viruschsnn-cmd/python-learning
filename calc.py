@@ -2,7 +2,7 @@ def add(a, b):
     return a + b
 
 
-def subtrackt(a, b):
+def subtract(a, b):
     return a - b
 
 
