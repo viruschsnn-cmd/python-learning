@@ -12,13 +12,15 @@ def multiply(a, b):
 
 def divide(a, b):
     if b == 0:
-        return "делить на 0 нельзя!"
+        raise ValueError("Division by zero")
     return a / b
 
 
 def power(a, b):
-    return a**b
+    return a ** b
 
 
 def modulo(a, b):
+    if b == 0:
+        raise ValueError("Division by zero")
     return a % b
